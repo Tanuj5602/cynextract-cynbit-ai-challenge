@@ -1,0 +1,172 @@
+{
+ "rental_A_digital.pdf": {
+  "doc_type": "rental_agreement",
+  "truth": {
+   "landlord_name": "Mohit Khandelwal",
+   "tenant_name": "Harish Rathore",
+   "property_address": "Flat 110, Krishna Nivas, Jawahar Nagar, Jodhpur, Rajasthan 342058",
+   "monthly_rent": 51000,
+   "security_deposit": 153000,
+   "start_date": "2024-12-07",
+   "end_date": "2025-11-06",
+   "agreement_date": "2024-11-22"
+  }
+ },
+ "rental_B_noisy_scan.png": {
+  "doc_type": "rental_agreement",
+  "truth": {
+   "landlord_name": "Deepak Khandelwal",
+   "tenant_name": "Swati Khandelwal",
+   "property_address": "Flat 270, Green Valley, Malviya Nagar, Kota, Rajasthan 324064",
+   "monthly_rent": 14500,
+   "security_deposit": 87000,
+   "start_date": "2023-02-21",
+   "end_date": "2024-01-20",
+   "agreement_date": "2023-02-10"
+  }
+ },
+ "rental_C_clean_scan.png": {
+  "doc_type": "rental_agreement",
+  "truth": {
+   "landlord_name": "Komal Mathur",
+   "tenant_name": "Karan Soni",
+   "property_address": "Flat 317, Pink City Towers, Tonk Road, Ajmer, Rajasthan 305091",
+   "monthly_rent": 44500,
+   "security_deposit": 89000,
+   "start_date": "2024-10-13",
+   "end_date": "2025-09-12",
+   "agreement_date": "2024-10-05"
+  }
+ },
+ "rental_D_UNSEEN_layout.png": {
+  "doc_type": "rental_agreement",
+  "truth": {
+   "landlord_name": "Amit Gupta",
+   "tenant_name": "Gaurav Agarwal",
+   "property_address": "Flat 418, Krishna Nivas, Sodala, Kota, Rajasthan 324021",
+   "monthly_rent": 53500,
+   "security_deposit": 160500,
+   "start_date": "2022-10-30",
+   "end_date": "2023-09-29",
+   "agreement_date": "2022-10-11"
+  }
+ },
+ "rental_B_poor_scan_hard.png": {
+  "doc_type": "rental_agreement",
+  "truth": {
+   "landlord_name": "Vikram Mathur",
+   "tenant_name": "Vivek Mathur",
+   "property_address": "Flat 579, Lotus Heights, Bani Park, Ajmer, Rajasthan 305015",
+   "monthly_rent": 65000,
+   "security_deposit": 195000,
+   "start_date": "2024-05-23",
+   "end_date": "2025-04-22",
+   "agreement_date": "2024-05-12"
+  }
+ },
+ "id_A_digital.pdf": {
+  "doc_type": "id_card",
+  "truth": {
+   "name": "Suresh Bhatt",
+   "dob": "1989-04-10",
+   "gender": "Male",
+   "id_number": "293614818564",
+   "address": "Flat 414, Aravali Homes, Sodala, Ajmer, Rajasthan 305017"
+  }
+ },
+ "id_B_noisy_scan.png": {
+  "doc_type": "id_card",
+  "truth": {
+   "name": "Harish Pareek",
+   "dob": "1979-02-22",
+   "gender": "Female",
+   "id_number": "877479046171",
+   "address": "Flat 228, Aravali Homes, Jawahar Nagar, Kota, Rajasthan 324075"
+  }
+ },
+ "id_C_clean_scan.png": {
+  "doc_type": "id_card",
+  "truth": {
+   "name": "Kavita Saini",
+   "dob": "1966-01-08",
+   "gender": "Male",
+   "id_number": "601984253920",
+   "address": "Flat 275, Aravali Homes, Vidhyadhar Nagar, Jodhpur, Rajasthan 342054"
+  }
+ },
+ "id_D_UNSEEN_layout.png": {
+  "doc_type": "id_card",
+  "truth": {
+   "name": "Anjali Jain",
+   "dob": "1968-07-29",
+   "gender": "Male",
+   "id_number": "650379994620",
+   "address": "Flat 406, Ganga Enclave, Malviya Nagar, Jaipur, Rajasthan 302067"
+  }
+ },
+ "invoice_A_digital.pdf": {
+  "doc_type": "invoice",
+  "truth": {
+   "vendor_name": "Nova Traders & Co.",
+   "vendor_gstin": "29XEJCB1500C8Z7",
+   "invoice_number": "A31882",
+   "invoice_date": "2023-10-12",
+   "buyer_name": "Nova Infotech Pvt. Ltd.",
+   "subtotal": 333500.0,
+   "gst_amount": 60030.0,
+   "total": 393530.0
+  }
+ },
+ "invoice_B_noisy_scan.png": {
+  "doc_type": "invoice",
+  "truth": {
+   "vendor_name": "Om Enterprises Pvt Ltd",
+   "vendor_gstin": "08WBYEL8620L7ZO",
+   "invoice_number": "INV-2026-07889",
+   "invoice_date": "2025-08-18",
+   "buyer_name": "Orbit Logistics Pvt Ltd",
+   "subtotal": 327750.0,
+   "gst_amount": 58995.0,
+   "total": 386745.0
+  }
+ },
+ "invoice_C_clean_scan.png": {
+  "doc_type": "invoice",
+  "truth": {
+   "vendor_name": "Shree Enterprises India Pvt. Ltd.",
+   "vendor_gstin": "08URVSP4104U3ZY",
+   "invoice_number": "SHR/24-24/0663",
+   "invoice_date": "2025-11-23",
+   "buyer_name": "Vertex Industries Pvt. Ltd.",
+   "subtotal": 1295750.0,
+   "gst_amount": 233235.0,
+   "total": 1528985.0
+  }
+ },
+ "invoice_D_UNSEEN_layout.png": {
+  "doc_type": "invoice",
+  "truth": {
+   "vendor_name": "Nova Enterprises Pvt Ltd",
+   "vendor_gstin": "24LQHMD6025X5Z1",
+   "invoice_number": "A59371",
+   "invoice_date": "2026-10-05",
+   "buyer_name": "Om Enterprises & Co.",
+   "subtotal": 1041750.0,
+   "gst_amount": 187515.0,
+   "total": 1229265.0
+  }
+ },
+ "invoice_A_poor_scan_hard.png": {
+  "doc_type": "invoice",
+  "truth": {
+   "vendor_name": "Sigma Industries India Pvt. Ltd.",
+   "vendor_gstin": "29DAVVD9026S2Z6",
+   "invoice_number": "A18677",
+   "invoice_date": "2024-12-24",
+   "buyer_name": "Om Services & Co.",
+   "subtotal": 836000.0,
+   "gst_amount": 150480.0,
+   "total": 986480.0
+  }
+ }
+}
