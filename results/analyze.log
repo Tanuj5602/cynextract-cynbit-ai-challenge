@@ -1,0 +1,66 @@
+{
+ "seen": {
+  "field_accuracy": {
+   "point": 0.9425,
+   "lo": 0.9151,
+   "hi": 0.9661
+  },
+  "auto_coverage": {
+   "point": 0.7728,
+   "lo": 0.7232,
+   "hi": 0.8189
+  },
+  "auto_precision": {
+   "point": 0.9987,
+   "lo": 0.996,
+   "hi": 1.0
+  },
+  "silent_error_rate": {
+   "point": 0.001,
+   "lo": 0.0,
+   "hi": 0.003
+  },
+  "stp_rate": {
+   "point": 0.5486,
+   "lo": 0.4722,
+   "hi": 0.625
+  },
+  "stp_exact_of_stp": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  }
+ },
+ "unseen": {
+  "field_accuracy": {
+   "point": 0.4643,
+   "lo": 0.41,
+   "hi": 0.5131
+  },
+  "auto_coverage": {
+   "point": 0.3869,
+   "lo": 0.3242,
+   "hi": 0.4463
+  },
+  "auto_precision": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "silent_error_rate": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "stp_rate": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "stp_exact_of_stp": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  }
+ }
+}

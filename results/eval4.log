@@ -1,0 +1,101 @@
+dev=144 docs  test=192 docs
+classifier {'seen_ABC': 1.0, 'unseen_D': 1.0}
+dev fields=938  tier1 acc=0.984  threshold=0.799  ECE(oof)=0.0113
+{
+ "config": {
+  "target_precision": 0.995,
+  "threshold": 0.7988976610889731,
+  "n_dev_docs": 144,
+  "n_test_docs": 192,
+  "n_dev_fields": 938,
+  "n_test_fields": 1344
+ },
+ "classifier": {
+  "seen_ABC": 1.0,
+  "unseen_D": 1.0
+ },
+ "seen": {
+  "n_fields": 1008,
+  "accuracy": 0.9117063492063492,
+  "coverage": 0.9027777777777778,
+  "auto_precision": 0.9978021978021978,
+  "silent_error_rate": 0.001984126984126984,
+  "error_catch_rate": 0.9775280898876404,
+  "n_docs": 144,
+  "stp_rate": 0.8333333333333334,
+  "stp_exact_rate": 0.9916666666666667,
+  "doc_exact_rate": 0.8263888888888888,
+  "review_fields_per_doc": 0.6805555555555556,
+  "fields_per_doc": 7.0
+ },
+ "unseen": {
+  "n_fields": 336,
+  "accuracy": 0.44345238095238093,
+  "coverage": 0.43154761904761907,
+  "auto_precision": 0.993103448275862,
+  "silent_error_rate": 0.002976190476190476,
+  "error_catch_rate": 0.9946524064171123,
+  "n_docs": 48,
+  "stp_rate": 0.0,
+  "stp_exact_rate": null,
+  "doc_exact_rate": 0.0,
+  "review_fields_per_doc": 3.9791666666666665,
+  "fields_per_doc": 7.0
+ },
+ "baseline_ocr_conf": {
+  "seen": {
+   "n_fields": 1008,
+   "accuracy": 0.9117063492063492,
+   "coverage": 0.8601190476190477,
+   "auto_precision": 0.994232987312572,
+   "silent_error_rate": 0.00496031746031746,
+   "error_catch_rate": 0.9438202247191011,
+   "threshold": 0.889999999
+  },
+  "unseen": {
+   "n_fields": 336,
+   "accuracy": 0.44345238095238093,
+   "coverage": 0.37797619047619047,
+   "auto_precision": 1.0,
+   "silent_error_rate": 0.0,
+   "error_catch_rate": 1.0,
+   "threshold": 0.889999999
+  }
+ },
+ "ablation_methods_seen": {
+  "kv only": 0.7609126984126984,
+  "+ prose patterns": 0.8065476190476191,
+  "+ context mining": 0.8908730158730159,
+  "+ checksummed patterns": 0.9087301587301587,
+  "+ cross-field constraints (full)": 0.9117063492063492
+ },
+ "ablation_ocr_preprocessing": {
+  "none": {
+   "clean": 0.996031746031746,
+   "noisy": 1.0,
+   "poor": 0.6626984126984127,
+   "all": 0.8862433862433863,
+   "mean_ocr_seconds": 1.1178540234212522
+  },
+  "auto": {
+   "clean": 0.996031746031746,
+   "noisy": 1.0,
+   "poor": 0.6507936507936508,
+   "all": 0.8822751322751323,
+   "mean_ocr_seconds": 1.2651460104518466
+  },
+  "full": {
+   "clean": 0.9047619047619048,
+   "noisy": 0.9007936507936508,
+   "poor": 0.7142857142857143,
+   "all": 0.83994708994709,
+   "mean_ocr_seconds": 2.778195414278242
+  }
+ },
+ "latency": {
+  "median_s": 0.5355819463729858,
+  "p95_s": 0.8998519539833065,
+  "scan_median_s": 0.5733373165130615,
+  "digital_median_s": 0.002645730972290039
+ }
+}
