@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+opencv-python-headless
+pytesseract
+pdfplumber
+reportlab
+rapidfuzz
+python-dateutil
+joblib
+matplotlib
+streamlit>=1.40
+anthropic        # optional: only for the Tier-2 LLM path
+pytest
